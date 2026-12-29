@@ -2,6 +2,42 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [0.4.2] - 2026-12-29
+
+Supports iOS/iPadOS 27.0–27.2.1.
+
+### Added
+
+- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.
+- **Import a font by path**: in System Font, import a `.ttf` / `.ttc` / `.otf` directly from a file path, in addition to the file picker.
+- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.
+
+### Fixed
+
+- Fixed initialization and "Apply" failures/crashes on more device models.
+- Fixed importing fonts from files other apps provide.
+- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.
+- Various stability fixes.
+
+## [0.4.1] - 2026-12-29
+
+Supports iOS/iPadOS 27.0–27.2.1.
+
+### Fixed
+
+- Fixed known issues.
+
+## [0.4.0] - 2026-12-29
+
+Supports iOS/iPadOS 27.0–27.2.1.
+
+### Added
+
+- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.
+- **WeType (微信输入法) Skin** (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import `.zip` skin packs, separate light/dark configs, automatic backup and one-tap restore.
+- **System Font replacement**: replace the system font (iOS 27 compatible).
+- **SpringBoard tweaks**: status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.
+
 ## [0.2.6] - 2026-12-21
 
 ### Added
